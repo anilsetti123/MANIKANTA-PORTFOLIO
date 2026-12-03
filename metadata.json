@@ -1,0 +1,8 @@
+{
+  "name": "Rune — 3D Creator",
+  "description": "Portfolio of Rune, a 3D creator specializing in 3D modeling, rendering, motion design, branding, and web design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

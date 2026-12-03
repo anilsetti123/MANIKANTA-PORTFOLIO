@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    background-color: #050505;
+    color: #f3f4f6;
+    font-family: "Kanit", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c084fc;
+    outline-offset: 3px;
+  }
+}
+
+/* Signature oversized metallic silver display typography */
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #dbe4ec 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Signature glossy purple-gradient interactive CTA button */
+.purple-cta-btn {
+  background: linear-gradient(
+    123deg,
+    #18011f 6%,
+    #9333ea 38%,
+    #7e22ce 68%,
+    #c026d3 100%
+  );
+  box-shadow:
+    0px 8px 24px rgba(147, 51, 234, 0.32),
+    4px 4px 12px rgba(168, 85, 247, 0.55) inset;
+  outline: 2px solid rgba(255, 255, 255, 0.92);
+  outline-offset: -3px;
+  transition:
+    transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.purple-cta-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.08);
+  box-shadow:
+    0px 12px 30px rgba(168, 85, 247, 0.45),
+    4px 4px 14px rgba(192, 132, 252, 0.65) inset;
+}
+
+.purple-cta-btn:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.purple-cta-btn:focus-visible {
+  outline: 2px solid #f3f4f6;
+  outline-offset: 4px;
+}
+
+.ghost-pill-btn {
+  border: 2px solid rgba(215, 226, 234, 0.72);
+  color: #f3f4f6;
+  background: rgba(5, 5, 5, 0.72);
+  transition:
+    background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ghost-pill-btn:hover {
+  background: rgba(215, 226, 234, 0.14);
+  border-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.ghost-pill-btn:active {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .purple-cta-btn:hover,
+  .purple-cta-btn:active,
+  .ghost-pill-btn:hover,
+  .ghost-pill-btn:active {
+    transform: none;
+  }
+}
